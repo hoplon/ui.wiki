@@ -35,7 +35,7 @@ Good apis are supposed to be cohesive. External stylesheets and html smear simil
 
 We’re supposed to separate different concerns, like presentation from data, not content from styles (whatever that means).
 
-### How do you then replace things like media queries?
+### How do you then handle things like media queries and breakpoints?
 The vectors are the media queries! 
 
 https://github.com/hoplon/ui/blob/master/tst/hoplon/ui-test-app.cljs.hl
@@ -49,6 +49,8 @@ For example:
   "Add Thing”)
 ```
 The vector after `:w` (width) means set the width to `“100%”` below the screen width contained in the var `sm`, and `200` pixels when the screen is above it.
+
+This can be much more powerful than anything bootstrap offers for responsive layouts. Bootstrap gives you 4 hardcoded breakpoints that you have to deal with via stylesheets. This gives you an infinite number of them.
 
 ### What attributes can `window` element take?
 You can find those here: https://github.com/hoplon/ui/blob/master/src/hoplon/ui.cljs.hl#L551
