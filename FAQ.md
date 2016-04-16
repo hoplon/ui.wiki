@@ -28,5 +28,10 @@ Here are some of the ideas behind `hoplon/ui`
 
 For example, if you want to convert a bootstrap theme into one for `hoplon/ui`, you`d need to simply associate the stylistic attributes (like colors, font sizes, etc) with clojurescript vars like i do at the top of `ui.cljs.hl` then bind to them from your code. It is perhaps a bit more effort up front, but we can assure you from our own experience that saves us an enormous amount of time afterwards. It’s quite nice to get an error and a stack trace when you make a stylistic mistake because you used a var instead of a query to associate a style with an element.
 
+### Do you eschew stylesheets completely?
+Absolutely! Why fish around in the dom for things with string matching queries when you could just bind to variables instead?
+
+Good apis are supposed to be cohesive. External stylesheets and html smear similar concerns all over the app in different languages.
+
 ### What attributes can `window` element take?
 You can find those here: https://github.com/hoplon/ui/blob/master/src/hoplon/ui.cljs.hl#L551
