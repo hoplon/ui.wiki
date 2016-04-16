@@ -5,6 +5,8 @@ As time of writing, hoplon/ui isn't available yet in clojar. But, of course, and
 
 In the `hoplon/hoplon` [repo](https://github.com/hoplon/hoplon), there is a branch that introduces support for responsive attributes. We need it to use `ui`! So if you `git checkout` that branch `https://github.com/hoplon/hoplon/tree/responsive-layout-attributes` and `build-jar`, then clone `hoplon/ui` and `boot build`, you should be able to start using `hoplon/ui` library.
 
+You might want to `boot run` the library first, and play with the demos in what was originally intended to be the test directory.
+
 ### Where are you at? How can I help?
 The biggest deficiencies right now are:
 1. the responsive layout logic leaks due to the fact we haven’t written the logic to detach the handlers, 
