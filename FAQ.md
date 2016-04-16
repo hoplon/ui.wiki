@@ -1,4 +1,4 @@
-Welcome to the hoplon/ui FAQ! More QAs to come. If you don't find what you are looking for, come by the Hoplon Slack Channel and we will be glad to help!
+Welcome to the hoplon/ui FAQ! More Q&As to come. If you don't find what you are looking for, come by the Hoplon Slack Channel and we will be glad to help!
 
 ### How can I use it?
 As time of writing, hoplon/ui isn't available yet in clojar. But, of course, and can use it and, in fact, it would be great if you gave it a try!  While we continue to uncover occasional cases we didn’t account for, this is the fastest we’ve ever built a client side application.
