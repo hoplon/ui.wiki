@@ -33,5 +33,20 @@ Absolutely! Why fish around in the dom for things with string matching queries w
 
 Good apis are supposed to be cohesive. External stylesheets and html smear similar concerns all over the app in different languages.
 
+We’re supposed to separate different concerns, like presentation from data, not content from styles (whatever that means).
+
+### How do you then replace things like media queries?
+The vectors are the media queries! 
+
+https://github.com/hoplon/ui/blob/master/tst/hoplon/ui-test-app.cljs.hl
+
+In fact, unnecessary “queries” are exactly what we're trying to get away from. We think `ui` offers a better way of doing responsive layouts.
+
+For example:
+```clojure
+(u/button  :w ["100%" sm 200] :h 50 :click #(swap! things conj (count @things)) "Add Thing”)
+```
+The vector after `:w` (width) means set the width to `“100%”` below the screen width contained in the var `sm`, and `200` pixels when the screen is above it.
+
 ### What attributes can `window` element take?
 You can find those here: https://github.com/hoplon/ui/blob/master/src/hoplon/ui.cljs.hl#L551
