@@ -8,8 +8,11 @@ If you checkout `https://github.com/hoplon/hoplon/tree/responsive-layout-attribu
 ### Where are you at? How can I help?
 The biggest deficiencies right now are:
 1. the responsive layout logic leaks due to the fact we haven’t written the logic to detach the handlers, 
+
 2. the responsive layouts initialize to the largest screen size, 
+
 3. the box model hasn’t been applied to the body element within the window element itself, so there has to be another elem within it to use certain attributes,
+
 4. the component libraries themselves need to be built out.
 
 The next steps would be to properly implement checkboxes and dropdowns.
@@ -18,7 +21,9 @@ Help building out the individual component elements would also be much appreciat
 
 ### Why `hoplon/ui`? What are the ideas behind it? 
 Here are some of the ideas behind `hoplon/ui`
+
 1. selector queries should be avoided due to their unmanageability and inefficiency
+
 2. it is more cohesive to associate attributes with the elements to which they belong; placing them elsewhere leads to a poor separation of concerns. CSS runs contrary to both of these ideas by requiring the use of selectors for ​*everything*​ and factoring styles out into a separate language entirely. Consequently, our approach to hoplon/ui is not to support them. We don’t need to use `id` or `class` attributes at all because we rely on the use of variable bindings instead of selectors.
 
 For example, if you want to convert a bootstrap theme into one for `hoplon/ui`, you`d need to simply associate the stylistic attributes (like colors, font sizes, etc) with clojurescript vars like i do at the top of `ui.cljs.hl` then bind to them from your code. It is perhaps a bit more effort up front, but we can assure you from our own experience that saves us an enormous amount of time afterwards. It’s quite nice to get an error and a stack trace when you make a stylistic mistake because you used a var instead of a query to associate a style with an element.
