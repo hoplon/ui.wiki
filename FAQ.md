@@ -1,9 +1,9 @@
 Welcome to the hoplon/ui FAQ! More QAs to come. If you don't find what you are looking for, come by the Hoplon Slack Channel and we will be glad to help!
 
 ### How can I use it?
-As of writing, hoplon/ui isn't available yet in clojar. But, of course, and can use it and, in fact, it would be great if you gave it a try!  While we continue to uncover occasional cases we didn’t account for, this is the fastest we’ve ever built a client side application.
+As time of writing, hoplon/ui isn't available yet in clojar. But, of course, and can use it and, in fact, it would be great if you gave it a try!  While we continue to uncover occasional cases we didn’t account for, this is the fastest we’ve ever built a client side application.
 
-If you checkout `https://github.com/hoplon/hoplon/tree/responsive-layout-attributes` and `build-jar`, then clone `hoplon/ui` and `boot build` or `boot hoplon -m build-jar`, you should be able to start using it.
+In the `hoplon/hoplon` [repo](https://github.com/hoplon/hoplon), there is a branch that introduces support for responsive attributes. We need it to use `ui`. If you checkout this branch `https://github.com/hoplon/hoplon/tree/responsive-layout-attributes` and `build-jar`, then clone `hoplon/ui` and `boot build` or `boot hoplon -m build-jar`, you should be able to start using it.
 
 ### Where are you at? How can I help?
 The biggest deficiencies right now are:
