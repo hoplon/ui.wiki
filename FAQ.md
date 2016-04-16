@@ -56,7 +56,7 @@ This can be much more powerful than anything bootstrap offers for responsive lay
 You can find those here: https://github.com/hoplon/ui/blob/master/src/hoplon/ui.cljs.hl#L551
 
 ### How does `elem` work? Is it like `div`?
-Each `elem` actually produces three divs: the outer is `display: inline-table;`, the middle is table-cell, and then there's the inner block.
+Each `elem` actually produces three divs: the outer is `display: inline-table;`, the middle is `display: table-cell;`, and then there's the inner block.
 
 The outer div is used for sizing. The middle is used for stroke, borders, etc. The inner div is the thing itself, might be a button or whatever.
 
