@@ -45,8 +45,8 @@ In fact, unnecessary “queries” are exactly what we're trying to get away fro
 For example:
 ```clojure
 (u/button  
- :w ["100%" sm 200] :h 50 :click #(swap! things conj (count @things)) 
- "Add Thing”)
+  :w ["100%" sm 200] :h 50 :click #(swap! things conj (count @things)) 
+  "Add Thing”)
 ```
 The vector after `:w` (width) means set the width to `“100%”` below the screen width contained in the var `sm`, and `200` pixels when the screen is above it.
 
