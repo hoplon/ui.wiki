@@ -9,6 +9,7 @@ You might want to `boot run` the library first, and play with the demos in what 
 
 ### Where are you at? How can I help?
 The biggest deficiencies right now are:
+
 1. the responsive layout logic leaks due to the fact we haven’t written the logic to detach the handlers, 
 
 2. the responsive layouts initialize to the largest screen size, 
